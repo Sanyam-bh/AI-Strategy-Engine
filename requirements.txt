@@ -24,3 +24,8 @@ python-dotenv>=1.0.0     # Load env vars from .env file
 pydantic>=2.0.0          # Data validation (FastAPI models)
 loguru>=0.7.0            # Structured logging across all modules
 matplotlib>=3.7.0        # Prophet plot dependencies
+
+# ─── API Keys ─────────────────────────────────────────────────────────────────
+Create .env file and paste your api keys in this file
+OpenAI_API_Key = "Your OpenAI API key"
+Gemini_API_Key = "Your Gemini API Key"  
